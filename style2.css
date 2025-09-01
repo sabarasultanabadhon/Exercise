@@ -1,0 +1,106 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 10;
+}
+
+.nav-left ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-left ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav-left ul li a:hover {
+  color: #0dcaf0; /* Bootstrap info blue */
+}
+
+.nav-right a {
+  margin-left: 15px;
+  color: #fff;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.nav-right a:hover {
+  color: #0dcaf0;
+}
+
+/* Hero Background */
+.hero {
+  height: 100vh;
+  background: url('download\ \(1\).jpeg') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-text {
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 18px;
+}
+
+
+
+.card-container {
+  display: flex;            /* এক লাইনে card বসানোর জন্য */
+  gap: 20px;                /* card এর মধ্যে ফাঁকা */
+  justify-content: center;  /* মাঝখানে রাখবে */
+  margin-top: 50px;
+}
+
+.card {
+  width: 250px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+}
+
+.card img {
+  width: 10%;
+  height: auto;
+}
+
+.container {
+  padding: 15px;
+}
